@@ -74,7 +74,7 @@
 2026-12-04T07:57:36.616000+00:00 2026/12/04/[$LATEST]8b47062ef580494f8eef58774025f494 REPORT RequestId: c656eb6c-7700-465f-9f6c-b7008e352e03    Duration: 1643.18 ms    Billed Duration: 1644 ms        Memory Size: 128 MB    Max Memory Used: 92 MB
 ```
 
-- 気づき・疑問：
+- 気づき・疑問：想定より簡単な手順でAIサービスを公開することが可能であることを理解した
 
 ## 宿題
 
@@ -128,6 +128,6 @@
 <!-- 宿題まで書き終え、もう AWS を使わないと決めたときに片付けて、この欄を書いて push します。
      期限を過ぎても発展を続ける場合は「後で行う」を選んで予定の時期を書き、片付けたらこの欄を書き直して push します。 -->
 
-- 片付けの状況：済 / 後で行う（予定の時期：　　）
-- `terraform destroy` の最後の行：
-- state 用のバケットの削除（`delete-state-bucket.sh` の最後の行。バケット名に含まれるアカウント ID は伏せます）：
+- 片付けの状況：済
+- `terraform destroy` の最後の行：Destroy complete! Resources: 36 destroyed.
+- state 用のバケットの削除（`delete-state-bucket.sh` の最後の行。バケット名に含まれるアカウント ID は伏せます）：バケット simplechat-tfstate-643853579786-us-east-1 を削除しました。
